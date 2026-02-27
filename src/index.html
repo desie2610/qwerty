@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Список студентів</title>
+    <link rel="stylesheet" href="./index.css">
+</head>
+
+<body>
+    <div class="container">
+        <h1>Список студентів</h1>
+
+        <button id="get-students-btn">Отримати студентів</button>
+
+        <table id="students-table" border="1">
+            <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>Ім'я</th>
+                    <th>Вік</th>
+                    <th>Курс</th>
+                    <th>Навички</th>
+                    <th>Email</th>
+                    <th>Статус</th>
+                    <th>Дії</th>
+                </tr>
+            </thead>
+            <tbody>
+                <!-- Динамічно заповнюється -->
+            </tbody>
+        </table>
+
+        <h2>Додати нового студента</h2>
+
+        <form id="add-student-form">
+
+            <label>
+                Ім'я:
+                <input type="text" id="name" name="name" required>
+            </label>
+
+            <br><br>
+
+            <label>
+                Вік:
+                <input type="number" id="age" name="age" required>
+            </label>
+
+            <br><br>
+
+            <label>
+                Курс:
+                <input type="text" id="course" name="course" required>
+            </label>
+
+            <br><br>
+
+            <label>
+                Навички (через кому):
+                <input type="text" id="skills" name="skills" required>
+            </label>
+
+            <br><br>
+
+            <label>
+                Email:
+                <input type="email" id="email" name="email" required>
+            </label>
+
+            <br><br>
+
+            <label>
+                Записаний:
+                <input type="checkbox" id="isEnrolled" name="isEnrolled">
+            </label>
+
+            <br><br>
+
+            <button type="submit">Додати студента</button>
+
+        </form>
+    </div>
+
+    <script type="module" src="./app.js"></script>
+</body>
+</html>

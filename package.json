@@ -1,0 +1,23 @@
+{
+  "name": "qwerty",
+  "version": "1.0.0",
+  "description": "",
+  "scripts": {
+        "dev": "npx parcel src/index.html",
+    "build": "parcel build src/index.html --public-url /hw_16/",
+    "predeploy": "npm run build",
+    "deploy": "gh-pages -d dist",
+    "server": "npx json-server students.json"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@pnotify/core": "^5.2.0",
+    "@pnotify/desktop": "^5.2.0",
+    "@pnotify/mobile": "^5.2.0",
+    "gh-pages": "^6.3.0",
+    "json-server": "^0.17.4",
+    "parcel": "^2.16.4"
+  }
+}
